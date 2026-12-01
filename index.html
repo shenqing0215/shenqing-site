@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网站建设中</title>
+<meta name="description" content="网站正在建设中，敬请期待。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://shenqing.ggff.net/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="网站建设中">
+<meta property="og:description" content="网站正在建设中，敬请期待。">
+<meta name="theme-color" content="#0b0d10">
+<style>
+  :root{
+    --bg:#0b0d10;
+    --text:#e9ecf1;
+    --muted:#7f8794;
+    --line:rgba(255,255,255,.09);
+    --accent:#4d9dff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    padding:32px 24px;
+    -webkit-font-smoothing:antialiased;
+    position:relative;overflow:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:-30% 0 auto 0;height:80vh;
+    background:radial-gradient(circle at 50% 0%,rgba(77,157,255,.16),transparent 60%);
+    pointer-events:none;
+  }
+  main{position:relative;width:100%;max-width:520px;text-align:center}
+
+  .mark{
+    width:34px;height:34px;margin:0 auto 34px;
+    border:1px solid var(--line);border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.035);
+  }
+  .mark::after{
+    content:"";width:9px;height:9px;border-radius:50%;
+    background:var(--accent);
+    animation:breath 2.6s ease-in-out infinite;
+  }
+
+  h1{
+    font-size:30px;font-weight:500;letter-spacing:.01em;
+    line-height:1.5;margin-bottom:16px;
+  }
+  .desc{
+    font-size:14px;line-height:1.9;color:var(--muted);
+    max-width:34ch;margin:0 auto;
+  }
+
+  .bar{
+    width:132px;height:2px;margin:40px auto 0;border-radius:2px;
+    background:var(--line);overflow:hidden;
+  }
+  .bar span{
+    display:block;width:44%;height:100%;
+    background:var(--accent);border-radius:2px;
+    animation:slide 2.2s cubic-bezier(.65,.05,.36,1) infinite;
+  }
+
+  footer{
+    position:fixed;left:0;right:0;bottom:26px;
+    text-align:center;font-size:12px;color:#565d68;letter-spacing:.04em;
+  }
+
+  @keyframes slide{
+    0%{transform:translateX(-100%)}
+    100%{transform:translateX(330%)}
+  }
+  @keyframes breath{
+    0%,100%{opacity:.45;transform:scale(.86)}
+    50%{opacity:1;transform:scale(1)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .bar span,.mark::after{animation:none}
+    .bar span{width:100%;opacity:.5}
+  }
+  @media (max-width:420px){
+    h1{font-size:24px}
+    .desc{font-size:13px}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>网站正在建设中</h1>
+  <p class="desc">页面还在搭建，稍后会以完整的样子和你见面。</p>
+  <div class="bar" aria-hidden="true"><span></span></div>
+</main>
+<footer>shenqing.ggff.net</footer>
+</body>
+</html>
