@@ -13,3 +13,9 @@
 
 /posts/*
   Cache-Control: public, max-age=0, must-revalidate
+
+/post
+  Cache-Control: public, max-age=0, must-revalidate
+
+/about
+  Cache-Control: public, max-age=0, must-revalidate

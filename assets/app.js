@@ -24,7 +24,7 @@ async function renderHome() {
     }
     list.innerHTML = posts.map(p => `
       <li class="post-card">
-        <a class="title" href="/post.html?slug=${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a>
+        <a class="title" href="/post?slug=${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a>
         <div class="post-meta">
           <span>${escapeHtml(p.date)}</span>
           ${(p.tags || []).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('')}
@@ -62,7 +62,7 @@ async function renderPost() {
         (meta.tags || []).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('');
     }
     const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.href = `https://shenqing.ggff.net/post.html?slug=${encodeURIComponent(slug)}`;
+    if (canonical) canonical.href = `https://shenqing.ggff.net/post?slug=${encodeURIComponent(slug)}`;
     // marked 把 Markdown 转 HTML；内嵌 SVG 与提示框等原生 HTML 原样保留
     container.innerHTML = marked.parse(md, { gfm: true, breaks: false });
     buildToc(container);
